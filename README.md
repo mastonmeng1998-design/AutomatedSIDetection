@@ -1,2 +1,2 @@
-# AddrNon-specificityforSIDetection
-Addressing linguistic non-specificity for generalizable and interpretable SI detection
+# Automated Suicidal Ideation Detection
+generalizable and interpretable SI detection
